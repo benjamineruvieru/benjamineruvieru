@@ -5,7 +5,7 @@ Hello, I'm Benjamin, a passionate developer specializing in Android and iOS mobi
 
 - 🌱 Currently, I'm on a quest to expand my knowledge in all things tech. Whether it's exploring new programming languages, diving into the latest frameworks, or discovering innovative development techniques, I'm eager to absorb it all.
 - 👯 I'm actively seeking opportunities to collaborate with fellow React Native enthusiasts and professionals. Together, we can push the boundaries of mobile app development and create something extraordinary.
-- ⚡  Fun fact: When I'm not immersed in code, you'll find me lost in the rhythm of music or showering love on adorable dogs.
+
 
 Join me on this incredible journey of coding and exploration, where innovation knows no bounds. Let's connect, collaborate, and create the future together! 🚀
 
