@@ -1,10 +1,10 @@
 # Hi, I'm Benjamin 👋
 
-**Senior Mobile Engineer** building React Native apps for iOS and Android, from Lagos 🇳🇬 (open to remote).
+**Senior Mobile Engineer** building React Native apps for iOS and Android (open to remote).
 
 I've spent 5+ years shipping production apps, and I'll go below the JavaScript layer when a product needs it: native modules in **Kotlin, Swift, Objective-C and C++**, WebRTC, on-device ML, Live Activities, CarPlay and wearables. I also build the backends and web apps behind my apps, with Node.js, Next.js, AWS and Supabase.
 
-- 🛒 Currently at **OmniRetail**, building the field-sales and distribution app used across Nigeria and Ghana
+
 - 📦 Author of 5 open-source React Native libraries with **1.27M+ npm downloads**
 - 🗂️ All my apps in one place: **[Project Compilation →](https://github.com/benjamineruvieru/All-Projects-Compilation)**
 
